@@ -1,0 +1,9 @@
+{
+  "model": "gpt-4o-mini",
+  "temperature": 0.2,
+  "max_cycles_per_request": 25,
+  "max_actions_per_cycle": 8,
+  "vision_enabled": true,
+  "screenshot_max_dim": 1280,
+  "encrypted_api_key_b64": null
+}
