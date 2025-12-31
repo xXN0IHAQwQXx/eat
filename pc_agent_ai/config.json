@@ -1,0 +1,24 @@
+{
+  "openai": {
+    "model": "gpt-4o-mini",
+    "timeout_sec": 30,
+    "max_output_tokens": 600,
+    "temperature": 0.2
+  },
+  "agent": {
+    "loop_interval_ms": 150,
+    "max_steps_per_run": 200
+  },
+  "ui": {
+    "title": "PC Agent AI (Research/Test)",
+    "width": 980,
+    "height": 720
+  },
+  "safety": {
+    "pyautogui_failsafe": true,
+    "pyautogui_pause_sec": 0.0,
+    "max_actions_per_plan": 40,
+    "max_type_chars": 500
+  }
+}
+
