@@ -1,0 +1,27 @@
+{
+  "openai": {
+    "model": "gpt-4o-mini",
+    "timeout_seconds": 45,
+    "max_output_tokens": 900
+  },
+  "agent": {
+    "max_steps_per_run": 25,
+    "max_actions_per_step": 8,
+    "min_wait_ms": 50,
+    "default_wait_ms": 250,
+    "screenshot_max_width": 1024,
+    "screenshot_jpeg_quality": 70,
+    "diff_threshold": 3.0
+  },
+  "safety": {
+    "hotkey": "9+0",
+    "failsafe_top_left_abort": true,
+    "require_foreground_window_title_contains": "",
+    "max_move_per_action_px": 5000,
+    "max_type_chars_per_action": 300,
+    "max_wait_ms_per_action": 15000
+  },
+  "secrets": {
+    "openai_api_key_dpapi_b64": ""
+  }
+}
